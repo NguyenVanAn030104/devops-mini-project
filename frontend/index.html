@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List - DevOps Mini Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#" onclick="showSection('home')">🏠 Home</a>
+    <a href="#" onclick="showSection('about')">👤 About</a>
+  </nav>
+
+  <div id="home" class="section">
+    <h1>📋 My Todo List</h1>
+    <form id="todoForm">
+      <input type="text" id="title" placeholder="Tên công việc" required>
+      <input type="text" id="desc" placeholder="Mô tả (tùy chọn)">
+      <button type="submit">Thêm công việc</button>
+    </form>
+    <ul id="todoList"></ul>
+  </div>
+
+  <div id="about" class="section hidden">
+    <h1>👤 Thông tin cá nhân</h1>
+    <p><strong>Họ tên:</strong>NGUYEN VAN AN</p>
+    <p><strong>MSSV:</strong> 2251220266</p>
+    <p><strong>Lớp:</strong> 22CT3</p>
+    <img src="https://scontent.fhan5-6.fna.fbcdn.net/v/t39.30808-1/608003811_1401409408190160_3449185260636133061_n.jpg?stp=dst-jpg_s160x160_tt6&_nc_cat=105&ccb=1-7&_nc_sid=1d2534&_nc_ohc=fx9unKxM6-0Q7kNvwE74poo&_nc_oc=AdpXHWDzve56Pd02xwoscLjKkIM3REkzXcwhf867iMByBI3hsjzR6bMA8wvoIQpfWE4&_nc_zt=24&_nc_ht=scontent.fhan5-6.fna&_nc_gid=rm7FS5nJ07LZyudFLm3EPA&_nc_ss=7a3a8&oh=00_AfxEX9X0o6GOXA8T3E6RGh6qvjldp8vO5SMFHvVUa3jAcA&oe=69D0FDE2" alt="Avatar" style="width:200px;border-radius:50%;">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
